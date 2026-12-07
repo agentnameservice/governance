@@ -26,6 +26,8 @@ which team maintains a project repository.
 | `trust-index-spec` | Trust index specification | `@agentnameservice/trust-index-spec-maintainers` |
 | `ans-openshell` | ANS OpenShell integration | `@agentnameservice/ans-openshell-maintainers` |
 | `ans-gateway-auth` | ANS gateway authentication | `@agentnameservice/ans-gateway-auth-maintainers` |
+| `awesome-ans` | Curated ANS resources | `@agentnameservice/awesome-ans-maintainers` |
+| `ans-connectors` | Integrations with ANS | `@agentnameservice/ans-connectors-maintainers` |
 | `homebrew-ans`, `scoop-ans` | CLI distribution taps | `@agentnameservice/sdk-go-maintainers` |
 | `.github` | Org defaults | `@agentnameservice/tsc-owners` |
 | `governance` | This repository | `@agentnameservice/tsc` |
